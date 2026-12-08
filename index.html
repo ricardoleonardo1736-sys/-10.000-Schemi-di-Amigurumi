@@ -52,6 +52,17 @@ h1,h2,h3,p{margin:0 0 16px}
 @media(max-width:767px){.hero h2.lead{font-size:19px}.hero h1{font-size:27px}.hero .sub{font-size:13px}}
 </style>
 <div id="viewers"><b>120</b> <span>persone stanno visualizzando adesso.</span></div>
+<script>
+(() => {
+  const counter = document.querySelector('#viewers b');
+  let current = 120;
+  setInterval(() => {
+    const offset = 1 + Math.floor(Math.random() * 107);
+    current = 120 + ((current - 120 + offset) % 108);
+    counter.textContent = String(current);
+  }, 5000);
+})();
+</script>
 
 <style>
 .hero{padding:14px 0}
