@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview PA - IT</title>
+<meta name="claude:search" content="Pré-visualização estática de uma landing page de vendas em italiano para uma app com mais de 10.000 schemi de amigurumi. Mostra o topo verde, o pacote, os bónus, depoimentos, preço, garantia e FAQ em acordeão, reconstruídos a partir do JSON do Elementor. Imagens externas aparecem como caixas com o nome do ficheiro.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;900&family=Montserrat:wght@400;500;700;800&family=Roboto:wght@400;500;800&family=Open+Sans:wght@700&family=Lora&display=swap" rel="stylesheet">
+<style>
+/* Pré-visualização fiel ao JSON Elementor "PA - IT" — cores, fontes e ordem originais */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#000;font:16px/1.5 Roboto,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}.narrow{max-width:720px}
+h1,h2,h3,p{margin:0 0 16px}
+.c{text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:repeating-linear-gradient(45deg,#e9ecef,#e9ecef 10px,#f4f6f8 10px,#f4f6f8 20px);border:2px dashed #9aa3ad;color:#4a5560;font:600 13px/1.3 Montserrat,sans-serif;text-align:center;padding:16px;border-radius:6px;word-break:break-all}
+.ph small{font-weight:400}
+.media img{display:block;width:100%;height:auto}
+.note{background:#fff8d6;border:1px solid #e6cf6a;color:#5a4a00;font:13px/1.4 Arial,sans-serif;padding:8px 12px;text-align:center}
+</style>
+<!-- UTMify -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+  data-utmify-prevent-xcod-sck
+  data-utmify-prevent-subids
+  async
+  defer
+></script>
+<script>
+  window.pixelId = '6b14cd69f792265d30082f6a';
+  const utmifyPixel = document.createElement('script');
+  utmifyPixel.async = true;
+  utmifyPixel.defer = true;
+  utmifyPixel.src = 'https://cdn.utmify.com.br/scripts/pixel/pixel.js';
+  document.head.appendChild(utmifyPixel);
+</script>
+<!-- End UTMify -->
+</head>
+<body>
+
+<style>
+#viewers{position:sticky;top:0;width:100%;background:#fff;text-align:center;padding:5px 0;font:bold 14px Arial,sans-serif;color:#333;box-shadow:0 2px 4px rgba(0,0,0,.1);z-index:1000}
+#viewers b{color:#FF5722;font-size:18px}
+.hero{background:linear-gradient(0deg,rgba(255,255,255,.8),rgba(255,255,255,.8)),#00B16A;padding:30px 0}
+.hero h2.lead{font:900 26px/1.25 Poppins,sans-serif;text-transform:uppercase;letter-spacing:1px}
+.hero h1{font:900 49px/1.1 Poppins,sans-serif;color:#FF0606;text-transform:uppercase;letter-spacing:1px;text-shadow:0 0 10px rgba(0,0,0,.3)}
+.hero .sub{font:900 18px Poppins,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#080808}
+.video{aspect-ratio:16/9;margin:8px 0 20px}
+.vsl{max-width:360px;margin:10px auto 22px;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.28);border:6px solid #111}.vsl video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000}
+.limited{color:#FD0000;font:700 22px Roboto,sans-serif}
+@media(max-width:767px){.hero h2.lead{font-size:19px}.hero h1{font-size:27px}.hero .sub{font-size:13px}}
+</style>
+<div id="viewers"><b>120</b> <span>persone stanno visualizzando adesso.</span></div>
+<section class="hero"><div class="wrap narrow c">
+<h2 class="lead">Se trovare schemi di Amigurumi è sempre un problema, questa app è la soluzione di cui hai bisogno!</h2>
+<h1>+10.000 Schemi di Amigurumi</h1>
+<h2 class="sub">In un'app · passo dopo passo con le foto</h2>
+<div class="vsl"><video controls playsinline preload="metadata" poster="video/vsl-poster.jpg"><source src="video/vsl.mp4" type="video/mp4">Il tuo browser non supporta il video.</video></div>
+<h2 class="limited">Copie limitate</h2>
+</div></section>
+
+<style>.intro{padding:30px 0 40px}.intro p{font:700 25px/1.4 Poppins,sans-serif}@media(max-width:767px){.intro p{font-size:17px}}</style>
+<section class="intro"><div class="wrap c"><p>Non perdere questa straordinaria opportunità di avere più di 10.000 schemi di Amigurumi in un'unica app, perfettamente organizzati e sempre con te sul telefono, il tutto ad un prezzo imbattibile.</p></div></section>
+<style>
+.app{padding:20px 0 60px}
+.app .grid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:56px;align-items:center;max-width:980px;margin:0 auto}
+.app .aph{display:block;width:100%;height:auto;filter:drop-shadow(0 24px 30px rgba(0,60,40,.25))}
+.app h2{font:800 34px/1.15 Montserrat,sans-serif;margin-bottom:22px}
+.app h2 span{color:#16A34A}
+.app ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.app li{display:flex;gap:16px;align-items:flex-start}
+.app .fi{flex:none;width:48px;height:48px;border-radius:14px;background:#E6F7EE;color:#16A34A;display:grid;place-items:center}
+.app li b{display:block;font:700 19px/1.3 Montserrat,sans-serif;color:#111}
+.app li p{margin:2px 0 0;font:400 16px/1.45 Poppins,sans-serif;color:#444}
+@media(max-width:767px){.app .grid{grid-template-columns:minmax(0,1fr);gap:30px}.app .aph{max-width:240px;margin:0 auto}.app h2{font-size:25px;text-align:center}}
+</style>
+<section class="app"><div class="wrap"><div class="grid">
+<img class="aph" src="img/app-phone.png" alt="Schermata principale dell'app 10.000 Schemi di Amigurumi" width="674" height="1360">
+<div><h2>Tutti gli schemi <span>nel tuo telefono</span></h2><ul><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M11 4a7 7 0 1 0 4.2 12.6l4.6 4.6 1.4-1.4-4.6-4.6A7 7 0 0 0 11 4zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z" fill="currentColor"/></svg></span><div><b>Cerca per nome</b><p>Trova subito lo schema che vuoi tra più di 10.000 modelli.</p></div></li><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 5h16v2H4zm0 6h10v2H4zm0 6h16v2H4z" fill="currentColor"/></svg></span><div><b>Passo dopo passo, con le foto</b><p>Ogni schema è spiegato giro per giro, con una foto per ogni passaggio.</p></div></li><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><div><b>Continua da dove eri rimasta</b><p>L'app ricorda a che giro sei arrivata in ogni lavoro.</p></div></li><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L3.3 9.2l6.1-.6z" fill="currentColor"/></svg></span><div><b>Nuovi schemi ogni settimana</b><p>Trovi sempre idee nuove per i tuoi prossimi lavori.</p></div></li><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 4h16v12H7l-3 3z" fill="currentColor"/></svg></span><div><b>Gruppo esclusivo</b><p>Fai domande e condividi i tuoi lavori con le altre iscritte.</p></div></li><li><span class="fi"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 8h14v12H5zM3 5h18v3H3zm8 3h2v12h-2z" fill="currentColor"/></svg></span><div><b>Tutti i bonus dentro l'app</b><p>Guide, portachiavi, Natale, religiosi e il corso: tutto in un posto.</p></div></li></ul></div>
+</div></div></section>
+
+
+<style>
+.mint{background:#CCEFE1;position:relative}
+.wave{display:block;width:100%;height:64px;margin-bottom:-1px}
+.pack{padding:36px 0 100px}
+.pack h2{font:800 30px Montserrat,sans-serif;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.cols>div{display:grid;gap:20px}
+.cols .pk{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 20px rgba(0,60,40,.12)}
+@media(max-width:767px){.pack h2{font-size:20px}.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="mint">
+<svg class="wave" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 0h1000v20c-60 22-120 34-200 18S650 8 560 26 400 60 300 40 120 10 0 34z"/></svg>
+<div class="pack"><div class="wrap">
+<h2 class="c">Che cosa troverai nell'app?</h2>
+<div class="cols">
+<div><img class="pk" src="img/bambola.jpg" alt="Bambole amigurumi" width="1200" height="1200" loading="lazy"><img class="pk" src="img/animale.jpg" alt="Animali amigurumi" width="1200" height="1200" loading="lazy"></div>
+<div><img class="pk" src="img/carattere.jpg" alt="Personaggi amigurumi" width="1200" height="1200" loading="lazy"><img class="pk" src="img/natale.jpg" alt="Amigurumi di Natale" width="1200" height="1200" loading="lazy"><img class="pk" src="img/famoso.jpg" alt="Famosi amigurumi" width="1200" height="1200" loading="lazy"></div>
+</div>
+</div></div>
+</section>
+
+<style>
+.bonus{padding:36px 0 40px}
+.bonus h2.big{font:800 40px/1.2 Roboto,sans-serif;color:#101010;white-space:pre-line}
+.bonus .free{font:900 30px Poppins,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#FF104B;text-shadow:0 0 10px rgba(0,0,0,.3)}
+.box{margin:0 auto 32px;max-width:520px;text-align:center}
+.box .bk{display:block;width:62%;height:auto;margin:0 auto 12px;filter:drop-shadow(0 18px 22px rgba(0,60,40,.18))}.box .bk.wide{width:92%}
+.box p{font:500 20px/1.4 Roboto,sans-serif}
+@media(max-width:767px){.bonus h2.big{font-size:25px}.bonus .free{font-size:22px}}
+</style>
+<section class="mint">
+<svg class="wave" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#CCEFE1" d="M0 0h1000v64H0z"/><path fill="#fff" opacity=".6" d="M0 0h1000v14c-80 20-160 26-240 12S600 0 500 18 320 44 220 30 80 4 0 22z"/></svg>
+<div class="bonus"><div class="wrap">
+<h2 class="big c">E HO ALTRE SORPRESE PER TE!
+Se acquisti l'app oggi riceverai anche</h2>
+<h1 class="free c">BONUS GRATUITI!</h1>
+<div class="box"><img class="bk" src="img/bonus-guida.png" alt="Bonus 1: Amigurumi da Zero" loading="lazy"><p>Padroneggia l'arte degli amigurumi con la nostra guida definitiva!</p></div>
+<div class="box"><img class="bk" src="img/bonus-portachiavi.png" alt="Bonus 2: Portachiavi Amigurumi" loading="lazy"><p>Aggiungi un tocco di personalità ai tuoi portachiavi con i nostri modelli divertenti!</p></div>
+<div class="box"><img class="bk" src="img/bonus-natale.png" alt="Bonus 3: Modelli di Natale" loading="lazy"><p>Sorprendi con questi modelli natalizi unici e adorabili!</p></div>
+<div class="box"><img class="bk" src="img/bonus-corso.png" alt="Bonus 4: corso online Amigurumi Premium" loading="lazy"><p>Porta le tue abilità al livello successivo con il nostro corso online unico!</p></div>
+</div></div>
+</section>
+
+<style>
+.grey{background:#F6F6F6}
+.testi{padding:100px 0}
+.testi .t1{font:800 30px Montserrat,sans-serif;color:#FF4141}
+.testi .t2{font:800 40px Montserrat,sans-serif;color:#050404}
+.car{position:relative;max-width:1000px;margin:10px auto 40px;--sw:360px}
+.car .track{position:relative;display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:10px calc(50% - var(--sw)/2) 24px}
+.car .track::-webkit-scrollbar{display:none}
+.car .sl{flex:0 0 var(--sw);min-width:0;scroll-snap-align:center;transition:transform .45s ease,opacity .45s ease;transform:scale(.88);opacity:.55}
+.car .sl.on{transform:scale(1);opacity:1}
+.car .tw{display:block;width:100%;height:auto;border-radius:24px;border:7px solid #111;box-shadow:0 16px 34px rgba(0,0,0,.2);background:#111}
+.car .nav{position:absolute;z-index:2;top:46%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#16A34A;font:700 24px/1 Montserrat,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer;display:grid;place-items:center}
+.car .prev{left:calc(50% - var(--sw)/2 - 23px)}.car .next{right:calc(50% - var(--sw)/2 - 23px)}
+.car .nav:focus-visible,.car .dot:focus-visible{outline:3px solid #16A34A;outline-offset:3px}
+.car .dots{display:flex;justify-content:center;gap:10px;margin-top:6px}
+.car .dot{width:12px;height:12px;border-radius:99px;border:0;padding:0;background:#cfcfcf;cursor:pointer;transition:width .3s,background .3s}
+.car .dot[aria-current="true"]{width:30px;background:#16A34A}
+.red{font:800 25px Montserrat,sans-serif;color:#FF4141}
+.red.s{font-size:23px;color:#FF1F02}
+.price{font:800 40px/35px Montserrat,sans-serif;color:#0a0a0a;margin:20px 0}
+.price del{font-size:25px;font-weight:200}
+.price small{display:block;font-size:12px;font-weight:200;margin-top:6px}
+.btn{display:inline-block;background:linear-gradient(#2BD46A,#16A34A);color:#fff;text-decoration:none;font:700 16px Montserrat,sans-serif;text-shadow:0 0 10px rgba(0,0,0,.3);padding:20px 50px;border-radius:40px;border:1px solid #0E7A35;box-shadow:0 6px 0 #0E7A35,0 10px 24px rgba(22,163,74,.45);animation:pulse .5s infinite alternate}
+.btn:hover{animation:none}
+@keyframes pulse{to{transform:scale(1.05)}}
+@media(max-width:767px){.testi{padding:80px 0}.testi .t1{font-size:23px}.testi .t2{font-size:25px}.red{font-size:24px}.car{--sw:68vw}.car .track{gap:14px}.car .prev{left:calc(50% - var(--sw)/2 - 18px)}.car .next{right:calc(50% - var(--sw)/2 - 18px)}.car .nav{width:40px;height:40px}}
+</style>
+<section class="grey testi"><div class="wrap c">
+<h2 class="t1">Le testimonianze</h2>
+<h3 class="t2">Dai nostri clienti!</h3>
+<div class="car" id="testi-car" aria-roledescription="carousel" aria-label="Testimonianze dei clienti">
+<div class="track" tabindex="0">
+<div class="sl"><img class="tw" src="img/testi-1.jpg" alt="Messaggio WhatsApp di una cliente con la sua bambola finita"></div>
+<div class="sl"><img class="tw" src="img/testi-2.jpg" alt="Messaggio WhatsApp di una cliente con le sue prime creazioni natalizie"></div>
+<div class="sl"><img class="tw" src="img/testi-3.jpg" alt="Messaggio WhatsApp di una cliente con la bambola dottoressa"></div>
+</div>
+<div class="dots"></div>
+</div>
+<h2 class="red">VALORE PROMOZIONALE SOLO FINO ALLO SCADERE DEL TEMPO!</h2>
+<h2 class="red s">Copie limitate</h2>
+<div class="price"><del>180 €</del><br>17 €<small>OFFERTA VALIDA SOLO OGGI</small></div>
+<a class="btn" href="https://pay.hotmart.com/O95967885K?off=erahy1f3">VOGLIO GLI SCHEMI</a>
+</div></section>
+
+<style>
+.guar{padding:40px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.two .seal{display:block;width:260px;height:auto;margin:0 auto}
+.guar h2{font:800 35px Montserrat,sans-serif;color:#FF4141;text-align:center}
+.guar p{font:500 20px/1.4 Montserrat,sans-serif}
+@media(max-width:767px){.two{grid-template-columns:minmax(0,1fr)}.guar h2{font-size:25px}.guar p{font-size:17px}}
+</style>
+<section class="grey guar"><div class="wrap two">
+<img class="seal" src="img/sigillo.png" alt="Garanzia 90 giorni soddisfatti o rimborsati">
+<div><h2>Garanzia incondizionata di 90 giorni</h2><p>Se per qualsiasi motivo pensi che l'app non faccia per te, ti basta inviare un'e-mail al nostro team entro 90 giorni e ti rimborseremo l'intero importo, senza domande.</p></div>
+</div></section>
+
+<style>
+.anchor{background:#CCEFE1;padding:50px 0}
+.anchor .h1{font:800 35px Montserrat,sans-serif}
+.anchor .h2{font:700 30px Montserrat,sans-serif;color:#FF4141}
+.anchor .h3{font:400 20px/1.5 Montserrat,sans-serif}
+.anchor .h4{font:800 25px Montserrat,sans-serif;color:#FF4141}
+@media(max-width:767px){.anchor .h1,.anchor .h2{font-size:26px}.anchor .h4{font-size:20px}}
+</style>
+<section class="anchor"><div class="wrap c">
+<h2 class="h1">Potrei farti pagare più di 180 €</h2>
+<h2 class="h2">per questo pacchetto con i 4 bonus...</h2>
+<h2 class="h3">...perché ho investito <b>più di 11.000 €</b> nella mia formazione, in Francia e per tutta la vita, prima di decidere di creare questa app.<br><br>Ma la mia intenzione è aiutarti, quindi ti chiederò <b>solo un prezzo simbolico</b> rispetto a quello che vale.</h2>
+<h2 class="h4">Prezzo promozionale fino allo scadere del tempo!</h2>
+<div class="price"><del>180 €</del><br>17 €<small>OFFERTA VALIDA SOLO OGGI</small></div>
+<a class="btn" href="https://pay.hotmart.com/O95967885K?off=erahy1f3">VOGLIO GLI SCHEMI</a>
+</div></section>
+
+<style>
+.faqh{background:#CCEFE1;padding:10px 0 20px}
+.faqh h2{font:800 30px Montserrat,sans-serif;margin:0}
+.faq{background:#91E5C3;padding:25px 0 40px}
+.acc{max-width:1100px;margin:0 auto;padding:0 30px;display:grid;gap:12px}
+.acc details{background:#fff;border-radius:20px;overflow:hidden}
+.acc summary{list-style:none;cursor:pointer;background:#000;color:#fff;font:700 24px/1.583 "Open Sans",sans-serif;text-transform:uppercase;padding:20px 60px 15px 40px;position:relative}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"▸";position:absolute;right:24px;top:50%;transform:translateY(-50%)}
+.acc details[open] summary::after{content:"▾"}
+.acc .in{font:18px/1.667 Lora,serif;padding:15px 40px}
+@media(max-width:1024px){.acc summary{font-size:18px}.acc .in{font-size:16px;padding:20px 40px}}
+@media(max-width:767px){.faqh h2{font-size:26px}.acc{padding:0 12px}.acc summary{font-size:14px;padding:15px 50px 15px 15px}.acc .in{font-size:14px;padding:10px 20px}}
+</style>
+<section class="faqh"><div class="wrap c"><h2>DOMANDE FREQUENTI</h2></div></section>
+<section class="faq"><div class="acc">
+<details open><summary>QUANDO POTRÒ USARE L'APP?</summary><div class="in">Subito dopo l'acquisto riceverai <strong>immediatamente</strong> un'e-mail con l'accesso all'app, e potrai usarla A VITA con tutti gli schemi e i bonus.</div></details>
+<details><summary>Ho una garanzia?</summary><div class="in">Sì. Sono sicuro al 100% che amerai il contenuto di questo programma, per questo hai una garanzia completa di 90 giorni. Se in questo periodo non sei soddisfatto, scrivi un'e-mail al nostro team e ti rimborseremo il 100% del tuo denaro.</div></details>
+<details><summary>Come posso effettuare il pagamento?</summary><div class="in"><ul><li>Puoi pagare con carta di credito o di debito, American Express (AMEX), Google Pay, Apple Pay o PayPal, da qualsiasi paese del mondo.</li></ul></div></details>
+<details><summary>L'ACCESSO È IMMEDIATO?</summary><div class="in">Sì, appena il pagamento viene confermato riceverai IMMEDIATAMENTE un'e-mail con il link e le istruzioni per entrare nell'app.</div></details>
+</div></section>
+
+<style>.foot{background:linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)),#302E2E;padding:60px 0 40px}.foot p{font:400 10px/1.5 Roboto,sans-serif;color:#fff;text-shadow:0 0 10px rgba(0,0,0,.3)}@media(max-width:1024px){.foot{padding:30px 20px}}</style>
+<section class="foot"><div class="wrap c"><p>10.000 SCHEMI DI AMIGURUMI © 2024 – Tutti i diritti riservati.<br>Questo sito non è affiliato con Facebook né con alcuna entità di Facebook. Una volta lasciato Facebook, la responsabilità non è loro ma del nostro sito. Ci impegniamo a indicare chiaramente tutti i contenuti dei prodotti e a mostrare risultati reali.</p></div></section>
+
+<script>
+{
+  const car=document.getElementById('testi-car'), tr=car.querySelector('.track'), dots=car.querySelector('.dots');
+  const base=[...tr.children], N=base.length;
+  // 3 cópias para dar a volta sem fim: [cópia][originais][cópia]
+  base.forEach(x=>{const c=x.cloneNode(true);c.setAttribute('aria-hidden','true');tr.appendChild(c)});
+  base.slice().reverse().forEach(x=>{const c=x.cloneNode(true);c.setAttribute('aria-hidden','true');tr.insertBefore(c,tr.firstChild)});
+  const sl=[...tr.children];
+  let i=N, timer=null, paused=false, jumping=false;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for(let k=0;k<N;k++){const b=document.createElement('button');b.className='dot';b.type='button';b.setAttribute('aria-label','Testimonianza '+(k+1));b.onclick=()=>{go(N+k);restart()};dots.appendChild(b)}
+  const pos=k=>sl[k].offsetLeft-(tr.clientWidth-sl[k].clientWidth)/2;
+  const mark=()=>{dots.querySelectorAll('.dot').forEach((d,k)=>d.setAttribute('aria-current',k===i%N?'true':'false'));sl.forEach((x,k)=>x.classList.toggle('on',k===i))};
+  function jump(k){jumping=true;tr.style.scrollBehavior='auto';sl.forEach(x=>x.style.transition='none');i=k;mark();tr.scrollLeft=pos(k);
+    void tr.offsetWidth; // aplica o novo estado sem animação antes de voltar a ligar as transições
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{tr.style.scrollBehavior='';sl.forEach(x=>x.style.transition='');jumping=false}))}
+  function go(k){i=k;tr.scrollTo({left:pos(i),behavior:reduce?'auto':'smooth'});mark()}
+  function restart(){clearInterval(timer);if(!reduce)timer=setInterval(()=>{if(!paused)go(i+1)},2200)}
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(i+1);restart()}if(e.key==='ArrowLeft'){go(i-1);restart()}});
+  let st;tr.addEventListener('scroll',()=>{if(jumping)return;clearTimeout(st);st=setTimeout(()=>{
+    let k=0,best=1e9;sl.forEach((x,n)=>{const d=Math.abs(pos(n)-tr.scrollLeft);if(d<best){best=d;k=n}});
+    if(k<N)jump(k+N);else if(k>=2*N)jump(k-N);else if(k!==i){i=k;mark()}},140)});
+  car.addEventListener('mouseenter',()=>paused=true);car.addEventListener('mouseleave',()=>paused=false);
+  tr.addEventListener('touchstart',()=>{paused=true},{passive:true});tr.addEventListener('touchend',()=>{paused=false;restart()},{passive:true});
+  addEventListener('resize',()=>jump(i));
+  jump(N);restart();
+}
+</script>
+<script>
+/* Reserva: se o UTMify não carregar, passa os parâmetros do anúncio (utm_*, src, fbclid, gclid…) para todos os links de compra */
+{
+  const keys=/^(utm_[a-z_]+|src|fbclid|gclid|ttclid)$/i;
+  const q=new URLSearchParams(location.search), keep=[...q].filter(([k])=>keys.test(k));
+  if(keep.length) document.querySelectorAll('a.btn[href]').forEach(a=>{
+    try{const u=new URL(a.href);keep.forEach(([k,v])=>{if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()}catch(e){}
+  });
+}
+</script>
+</body>
+</html>
